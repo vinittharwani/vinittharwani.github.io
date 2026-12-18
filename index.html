@@ -1,40 +1,57 @@
-<!DOCTYPE html>
-<html lang="en"><head>
-<title>vinit tharwani</title>
-<link rel="stylesheet" href="/main.css">
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Technical writing and notes by Vinit Tharwani.">
+    <title>Vinit Tharwani</title>
+    <script src="/theme.js"></script>
+    <link rel="stylesheet" href="/main.css">
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="wrapper site-header-inner">
+        <a class="site-title" href="/">Vinit Tharwani</a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a class="page-link" href="/about.html">About</a>
+          <button class="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle theme"></button>
+        </nav>
+      </div>
+    </header>
 
-<body>
-<header class="site-header" role="banner"> </header>
-<main class="page-content" aria-label="Content">
-      <div class="wrapper">
-        <div class="home">
+    <main class="page-content wrapper">
+      <div class="home">
+        <section class="featured-post" aria-labelledby="featured-post-title">
+          <p class="featured-label"><a href="/writing/">Latest</a></p>
+          <h1 class="featured-post-title" id="featured-post-title">
+            <a href="/writing/is-attention-really-all-we-need.html">Is attention really all we need?</a>
+          </h1>
+          <p class="featured-meta">
+            <a href="/writing/is-attention-really-all-we-need.html">Keep reading →</a>
+          </p>
+        </section>
 
-<h2 class="post-list-heading">vinit tharwani</h2>
+        <section class="home-section" aria-labelledby="topics-heading">
+          <h2 class="section-heading" id="topics-heading"><a href="/topics/">Topics</a></h2>
+          <p class="topic-links">
+            <a href="/topics/deep-learning/">deep learning</a>,
+            <a href="/topics/scientific-computing/">scientific computing</a>,
+            <a href="/topics/systems-programming/">systems programming</a>,
+            <a href="/topics/paper-implementations/">paper implementations</a>,
+            <a href="/topics/physical-ai/">physical AI</a>,
+            <a href="/topics/outage-dissections/">outage dissections</a>
+          </p>
+        </section>
 
-  <div class="post-content e-content" itemprop="articleBody">
-    <p>currently exploring deep learning, robotics and neural engineering. i care about making intelligence better to help solve complex biological problems. i want to make the world a better place to live for everyone, and i would love to contribute in that mission via technology. </p> 
-<p>you can learn more about who i am on my <a href="about.html">about</a> page. </p>
-    </div>
-
-        <div class="home">
-<h2 class="post-list-heading">writings</h2>
-
-     <ol class="post-row">
-
- <time datetime="2026-09-20">08/11/2026</time> &emsp;
- <a href="/writing/is-attention-really-all-we-need.html">is attention really all we need?</a> <br>
-
- <time datetime="2026-09-20">09/10/2026</time> &emsp;
- <a href="/writing/intelligence-vs-superintelligence.html">intelligence vs superintelligence</a> <br>
-
- <time datetime="2026-09-20">30/09/2026</time> &emsp;
- <a href="/writing/perception-is-all-you-need.html">perception is all you need</a> <br>
-
-
-     </ol>
-
-    </div>
-  </div>
-
-</body>
+        <section class="home-section" aria-labelledby="writing-heading">
+          <h2 class="section-heading" id="writing-heading"><a href="/writing/">Writing</a></h2>
+          <ol class="writing-list">
+            <li><a href="/writing/is-attention-really-all-we-need.html">Is attention really all we need?</a></li>
+            <li><a href="/writing/how-much-ai-can-help-in-scientific-discovery.html">How much AI can help in scientific discovery?</a></li>
+            <li><a href="/writing/intelligence-vs-superintelligence.html">Intelligence vs superintelligence</a></li>
+          </ol>
+        </section>
+      </div>
+    </main>
+  </body>
 </html>
