@@ -718,6 +718,10 @@ a:focus-visible {
   justify-content: space-between;
 }
 
+.site-header-inner::after {
+  content: none;
+}
+
 .site-title,
 .site-title:visited {
   float: none;
@@ -732,6 +736,9 @@ a:focus-visible {
 .site-nav {
   float: none;
   position: static;
+  display: flex;
+  align-items: center;
+  gap: 20px;
   line-height: 1.4;
   background: transparent;
   border: 0;
@@ -743,6 +750,7 @@ a:focus-visible {
   color: var(--muted);
   font-size: 15px;
   text-transform: capitalize;
+  line-height: 1;
 }
 
 .site-nav .page-link:not(:last-child) {
@@ -750,22 +758,55 @@ a:focus-visible {
 }
 
 .theme-toggle {
-  width: 28px;
-  height: 28px;
-  margin-left: 14px;
-  padding: 0;
+  display: inline-flex;
+  width: 44px;
+  height: 26px;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 2px;
   border: 1px solid var(--rule);
+  border-radius: 999px;
+  color: var(--ink);
+  background: var(--rule);
+  cursor: pointer;
+  flex: 0 0 auto;
+  transition: background-color 160ms ease, border-color 160ms ease;
+}
+
+.theme-toggle-thumb {
+  display: grid;
+  width: 20px;
+  height: 20px;
+  place-items: center;
   border-radius: 50%;
   color: var(--ink);
-  background: transparent;
-  font-family: inherit;
-  line-height: 26px;
-  cursor: pointer;
-  vertical-align: middle;
+  background: var(--page);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.16);
+  transition: transform 160ms ease;
+}
+
+.theme-toggle-thumb svg {
+  display: block;
+  width: 13px;
+  height: 13px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+[data-theme="dark"] .theme-toggle {
+  border-color: var(--link);
+  background: var(--link);
+}
+
+[data-theme="dark"] .theme-toggle-thumb {
+  transform: translateX(18px);
 }
 
 .theme-toggle:hover {
-  background: var(--rule);
+  filter: brightness(0.96);
 }
 
 .theme-toggle:focus-visible {
@@ -1019,14 +1060,12 @@ a:focus-visible {
     font-size: 16px;
   }
 
-  .site-nav .page-link {
-    font-size: 14px;
+  .site-nav {
+    gap: 14px;
   }
 
-  .theme-toggle {
-    width: 26px;
-    height: 26px;
-    margin-left: 10px;
+  .site-nav .page-link {
+    font-size: 14px;
   }
 
   .writing-list li {
